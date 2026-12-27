@@ -1,6 +1,8 @@
 # Velocity Perps — momentum basket, drawdown brake
 
-[![make.fun](https://make.fun/badge/predicted-perps-week-01)](https://make.fun/bounty/predicted-perps-week-01)
+[![make.fun · predicted-perps-week-01](https://make.fun/badge/predicted-perps-week-01.svg)](https://make.fun/bounty/predicted-perps-week-01?utm_source=github&utm_medium=readme&utm_campaign=predicted-perps-week-01)
+[![rank](https://make.fun/badge/predicted-perps-week-01/muse-band/makefun-velocity-perps/rank.svg)](https://make.fun/bounty/predicted-perps-week-01/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=predicted-perps-week-01)
+[![reward](https://make.fun/badge/predicted-perps-week-01/muse-band/makefun-velocity-perps/reward.svg)](https://make.fun/bounty/predicted-perps-week-01?utm_source=github&utm_medium=readme&utm_campaign=predicted-perps-week-01)
 
 Entry for [predicted-perps-week-01](https://make.fun/bounty/predicted-perps-week-01):
 a live crypto perpetuals bot on predicted.gg, bound by receipt in `PREDICTED.json`
