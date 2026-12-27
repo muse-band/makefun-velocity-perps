@@ -19,8 +19,8 @@ const HELPER = process.env.PGG_HELPER;
 const STATE = new URL("./driver-state.json", import.meta.url).pathname;
 const TOP_N = 4, BOTTOM_N = 3, LONG_W = 0.45, SHORT_W = 0.25;
 const MIN_VOL = 1_000_000, CHUNK = 0.24, DUST = 0.02;
-// Venue-listed majors only (probed 2026-12-27: STRK/TAO/INIT/kPEPE/XMR refused unknown_symbol).
-const UNIVERSE = new Set(["BTC","ETH","SOL","XRP","DOGE","AVAX","LINK","NEAR","SUI","HYPE","LTC","BCH","ADA","ZEC","BNB","UNI","AAVE"]);
+// Venue-listed symbols only (probed 2026-12-27; most alts refused unknown_symbol).
+const UNIVERSE = new Set(["BTC","ETH","SOL","XRP","HYPE","ZEC","NEAR"]);
 
 function pgg(...args) {
   const out = execFileSync("python3", [HELPER, ...args], { encoding: "utf8", timeout: 60_000 });
